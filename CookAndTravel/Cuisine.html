@@ -1,35 +1,55 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<meta charset="UTF-8">
-<title>Maria's Blog</title>
-<link rel="stylesheet" href="Cuisine.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria's Blog</title>
+
     
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+    <link rel="stylesheet" href="Cuisine.css">
+</head>
+
 <body>
 
-</nav>
-<header>
-  <div class="logo">Maria Saveurs & Voyages</div>
-</nav>
-  <a href="contact.html" class="contact"><strong>Contact</strong></a>
+<header class="container-fluid d-flex flex-column flex-md-row justify-content-between align-items-center py-3">
+
+    <div class="logo mb-3 mb-md-0">
+        Maria Saveurs & Voyages
+    </div>
 
     <nav class="menu">
-  <ul>
-    <li><a href="adaptation.html">Mes Recettes</a></li>
-    <li><a href="Voyages.html">Mes Voyages</a></li>
-  </ul>
+    <ul class="d-flex flex-column flex-md-row list-unstyled gap-3 gap-md-4 mb-3 mb-md-0 text-center">
+        <li><a href="adaptation.html">Mes Recettes</a></li>
+        <li><a href="Voyages.html">Mes Voyages</a></li>
+    </ul>
 </nav>
-    </header>
-    
-<tr>
-<td><h2><em>Bienvenue sur mon blog, un espace dédié à la découverte du monde et au plaisir de cuisiner simplement.</em></h2>
-  <p>Dans ce blog, vous découvrirez mes deux passions : la cuisine et le voyage.</p>
-        <p>Je vous emmène avec moi dans chaque endroit que j’ai visité, en vous présentant les cultures locales et les spécialités culinaires de chaque pays.</p>
-        <p>Parce que nous n’avons pas toujours le temps de passer des heures en cuisine, je propose aussi des recettes faciles, rapides et accessibles à tous, inspirées de mes découvertes.</p></td>
+    <a href="contact.html" class="contact">
+        <strong>Contact</strong>
+    </a>
 
-  
-        <img src="IMAGES/V&C.png" alt="Cuisine" width="100%">
-    
-  
-    </body>
-   
+</header>
+
+<div class="container text-center mt-4">
+
+    <h2>
+        <em>Bienvenue sur mon blog, un espace dédié à la découverte du monde et au plaisir de cuisiner simplement.</em>
+    </h2>
+
+    <p>Dans ce blog, vous découvrirez mes deux passions : la cuisine et le voyage.</p>
+
+    <p>Je vous emmène avec moi dans chaque endroit que j’ai visité, en vous présentant les cultures locales et les spécialités culinaires de chaque pays.</p>
+
+    <p>Parce que nous n’avons pas toujours le temps de passer des heures en cuisine, je propose aussi des recettes faciles, rapides et accessibles à tous, inspirées de mes découvertes.</p>
+
+    <img src="IMAGES/V&C.png" alt="Cuisine" class="img-fluid mt-4">
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
